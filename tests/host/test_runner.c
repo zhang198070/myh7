@@ -4,6 +4,7 @@ void test_mc_types_defaults(void);
 void test_rt_core_fixed_order(void);
 void test_ecat_fault_domain_recovery(void);
 void test_canopen_fault_domain_recovery(void);
+void test_diag_records_fault_event(void);
 
 int main(void) {
     test_mc_types_defaults();
@@ -14,5 +15,7 @@ int main(void) {
     printf("test_ecat_fault_domain_recovery: PASS\n");
     test_canopen_fault_domain_recovery();
     printf("test_canopen_fault_domain_recovery: PASS\n");
+    test_diag_records_fault_event();
+    printf("test_diag_records_fault_event: PASS\n");
     return 0;
 }

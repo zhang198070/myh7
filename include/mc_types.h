@@ -27,4 +27,12 @@ typedef struct {
     uint32_t overrun_count;
 } mc_health_t;
 
+typedef struct {
+    uint32_t timestamp_ms;
+    mc_domain_t domain;
+    uint32_t fault_code;
+    uint32_t retry_count;
+    uint32_t cycle_overrun_us;
+} mc_fault_event_t;
+
 #endif
