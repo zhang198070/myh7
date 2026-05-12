@@ -175,3 +175,13 @@ include/
 
 本规范的输出是“可实现的实时总线内核骨架”。  
 机器人/CNC 运动学、插补、RCTP、刀具半径补偿、刀具长度补偿将作为后续独立子项目规范处理，并通过统一上层运动接口接入本内核。
+
+## 11. Implementation Status
+
+- [x] Runtime scheduler skeleton
+- [x] EtherCAT isolated domain skeleton
+- [x] CANopen isolated domain skeleton
+- [x] Diagnostic ring buffer skeleton
+- [x] STM32H743 port interface stubs
+- [ ] SOEM real driver integration (next phase)
+- [ ] CANopen stack protocol completeness (next phase)
