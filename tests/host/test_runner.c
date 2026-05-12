@@ -3,6 +3,7 @@
 void test_mc_types_defaults(void);
 void test_rt_core_fixed_order(void);
 void test_ecat_fault_domain_recovery(void);
+void test_canopen_fault_domain_recovery(void);
 
 int main(void) {
     test_mc_types_defaults();
@@ -11,5 +12,7 @@ int main(void) {
     printf("test_rt_core_fixed_order: PASS\n");
     test_ecat_fault_domain_recovery();
     printf("test_ecat_fault_domain_recovery: PASS\n");
+    test_canopen_fault_domain_recovery();
+    printf("test_canopen_fault_domain_recovery: PASS\n");
     return 0;
 }
