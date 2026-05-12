@@ -2,11 +2,14 @@
 
 void test_mc_types_defaults(void);
 void test_rt_core_fixed_order(void);
+void test_ecat_fault_domain_recovery(void);
 
 int main(void) {
     test_mc_types_defaults();
     printf("test_mc_types_defaults: PASS\n");
     test_rt_core_fixed_order();
     printf("test_rt_core_fixed_order: PASS\n");
+    test_ecat_fault_domain_recovery();
+    printf("test_ecat_fault_domain_recovery: PASS\n");
     return 0;
 }
